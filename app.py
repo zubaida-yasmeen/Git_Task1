@@ -13,3 +13,5 @@ tasks = []
 def add_task(task):
     tasks.append(task)
     return f"Task '{task}' added!"
+def notify(message):
+    return f"Notification: {message}"
