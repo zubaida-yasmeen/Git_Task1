@@ -8,3 +8,8 @@ def login(username, password):
         return "Login successful!"
     else:
         return "Invalid credentials"
+tasks = []
+
+def add_task(task):
+    tasks.append(task)
+    return f"Task '{task}' added!"
